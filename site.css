@@ -1,0 +1,24 @@
+/* 静态隐私页和支持页共用本地字体及配色。页面可直接保存或打印。 */
+:root { color-scheme: light; font: 16px/1.8 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; color: #203046; background: #f5f6f8; }
+* { box-sizing:border-box }
+body { margin:0 }
+a { color:#a71c3b; text-decoration-thickness:1px; text-underline-offset:4px }
+a:focus-visible { outline:3px solid #126a9a; outline-offset:4px }
+header,main,footer { width:min(calc(100% - 36px),780px); margin:auto }
+header,footer { display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; padding:23px 0; font-size:14px }
+header strong { display:flex; align-items:center; gap:5px; font-size:17px; letter-spacing:.4px }
+header img { width:46px; height:46px }
+main { padding:clamp(21px,5vw,60px); border:1px solid #e3e6eb; border-radius:24px; background:white }
+h1,h2,h3 { line-height:1.45; color:#192739; text-wrap:pretty }
+h1 { margin:0 0 10px; font-size:clamp(28px,5vw,37px); font-weight:720 }
+h2 { margin:35px 0 10px; padding-top:25px; border-top:1px solid #e3e6eb; font-size:21px }
+h3 { margin:21px 0 7px; font-size:17px }
+p,ul,ol { margin:10px 0 }
+li+li { margin-top:8px }
+ol,ul { padding-left:1.4em }
+small,footer { color:#546374; font-size:14px }
+aside { padding:18px 21px; margin-top:24px; border-radius:14px; background:#fff3f4; color:#672639; font-weight:500 }
+code { font-family: ui-monospace,monospace; font-size:.92em; overflow-wrap:anywhere }
+footer { margin-bottom:32px; justify-content:flex-start }
+footer a { margin-left:auto }
+@media print { :root {background:white;font-size:11pt} main {padding:0;border:0} h2,h3 {break-after:avoid} header,footer {padding:8px 0} }
